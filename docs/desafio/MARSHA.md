@@ -13,7 +13,7 @@ Consulta de 14/12/2026 ao [Guia de Estilo Marsha P. Johnson](https://www.figma.c
 
 A altura do rodapé depende do conteúdo. Ambas as versões têm fundo branco, fluxo vertical, espaçamento de 24, recuo superior de 1 e inferior de 24. O cabeçalho usa o gradiente linear `gradient-subtle` de `#F5FFFB` a `#FFFFFF`. Não transportar contas, contatos ou links institucionais sem destino fornecido.
 
-Em **Logo e branding → Logo - Desktop e Mobile**, o cabeçalho desktop usa símbolo e nome na horizontal. O mobile usa apenas o nome. O rodapé desktop usa símbolo e nome em duas linhas. A exportação está desativada. Os SVGs oficiais e os prints autorizados para comparação ainda estão pendentes.
+Em **Logo e branding → Logo - Desktop e Mobile**, o cabeçalho desktop usa símbolo e nome na horizontal. O mobile usa apenas o nome. O rodapé desktop usa símbolo e nome em duas linhas. Como os arquivos oficiais estão indisponíveis, a demonstração usará a [identificação provisória em texto](../../README.md#identidade-visual). A comparação visual deverá registrar essa diferença.
 
 ## Button → Estilos → ButtonDefault
 
