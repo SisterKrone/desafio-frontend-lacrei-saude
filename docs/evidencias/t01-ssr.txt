@@ -1,0 +1,20 @@
+15/12/2026 · Home provisória · produção local
+Next start em 127.0.0.1:3161. Playwright em Chrome, altura 800 px.
+Comparação da Home após carregamento com e sem JavaScript, incluindo fonte, estilo, largura e erros de hidratação.
+Com JS desativado, o bloqueio intencional de scripts pelo navegador não conta como erro.
+Axe-core 4.14.1 executado no navegador com JS ativo, regras padrão.
+▲ Next.js 16.5.1
+- Local:         http://127.0.0.1:3161
+- Network:       http://127.0.0.1:3161
+✓ Ready in 455ms
+✓ Running next.config.ts took 64ms
+curl.exe -fsS / → CSS data-styled antes do main, com grid e gradiente. Bytes de CSS: 1325
+Chrome 159.0.8154.59
+375 JS desligado {"display":"grid","color":"rgb(19, 19, 19)","font":"nunito, \"nunito Fallback\", sans-serif","fontLoaded":true,"size":"32px","overflow":false} Erros: 0
+375 JS ligado {"display":"grid","color":"rgb(19, 19, 19)","font":"nunito, \"nunito Fallback\", sans-serif","fontLoaded":true,"size":"32px","overflow":false} Erros: 0
+axe violações: []
+1280 JS desligado {"display":"grid","color":"rgb(19, 19, 19)","font":"nunito, \"nunito Fallback\", sans-serif","fontLoaded":true,"size":"48px","overflow":false} Erros: 0
+1280 JS ligado {"display":"grid","color":"rgb(19, 19, 19)","font":"nunito, \"nunito Fallback\", sans-serif","fontLoaded":true,"size":"48px","overflow":false} Erros: 0
+axe violações: []
+375 px, SHA-256 idêntico com e sem JS = 06F188CDA343525B426220B32FAFFFB65BD3B7CEC753A0BE1E16E72CD4CAC11D
+1280 px, SHA-256 idêntico com e sem JS = 06F45DBF891DDA8D3DEAC46B7A01CA9B6E41AE96FF144C90CE86550BB287ED11
