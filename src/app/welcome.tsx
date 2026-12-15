@@ -2,7 +2,7 @@
 
 import styled, { css } from "styled-components";
 
-export const Welcome = styled.main`
+export const Welcome = styled.div`
   ${({ theme }) => {
     const { text, type, space, subtle, surface, art, breakpoint } = theme;
     return css`
@@ -11,7 +11,7 @@ export const Welcome = styled.main`
       align-content: center;
       align-items: center;
       justify-content: center;
-      min-height: 100svh;
+
       gap: ${space.lg};
       padding: ${space.xxl} ${space.md};
       background: linear-gradient(${subtle}, ${surface});

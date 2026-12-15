@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <Welcome id="conteudo">
+    <Welcome>
       <div>
         <p>Lacrei Saúde</p>
         <h1>Cuidado e respeito por quem você é.</h1>

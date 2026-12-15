@@ -12,12 +12,23 @@ import { theme } from "./theme";
 
 const GlobalStyle = createGlobalStyle`
   *, *::before, *::after { box-sizing: border-box; }
+  :focus-visible {
+    outline: ${theme.space.hairline} solid ${theme.focus};
+    outline-offset: ${theme.space.hairline};
+  }
   body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100svh;
+    overflow-wrap: anywhere;
     margin: 0;
     background: ${theme.surface};
     color: ${theme.text.body};
     font-family: ${theme.type.family};
     line-height: ${theme.type.normal};
+  }
+  main {
+    flex: 1;
   }
 `;
 
