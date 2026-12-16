@@ -1,15 +1,10 @@
-import { Message } from "../message";
 import type { Metadata } from "next";
+import { ProfessionalSearch } from "./professional-search";
 
 export const metadata: Metadata = {
   title: "Buscar atendimento | Desafio Lacrei Saúde",
 };
 
 export default function Attendance() {
-  return (
-    <Message>
-      <h1>Buscar atendimento</h1>
-      <p>Profissionais fictícios, dados de demonstração.</p>
-    </Message>
-  );
+  return <ProfessionalSearch />;
 }
