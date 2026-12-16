@@ -26,6 +26,17 @@ test("mantém o contraste do texto nos dois extremos do gradiente e no fundo bra
   }
 });
 
+test("mantém legíveis os selos e o menu aberto ou sob o ponteiro", () => {
+  expect(contrast(theme.text.strong, theme.soft)).toBeGreaterThanOrEqual(4.5);
+});
+
+test("distingue o foco e as bordas dos campos dos fundos da página e dos filtros", () => {
+  for (const background of [theme.surface, theme.subtle]) {
+    expect(contrast(theme.focus, background)).toBeGreaterThanOrEqual(3);
+    expect(contrast(theme.outline, background)).toBeGreaterThanOrEqual(3);
+  }
+});
+
 test("preserva o contraste dos rótulos e indicadores dos botões do Marsha", () => {
   for (const group of Object.values(theme.button)) {
     for (const [state, colors] of Object.entries(group)) {
@@ -34,19 +45,24 @@ test("preserva o contraste dos rótulos e indicadores dos botões do Marsha", ()
         state,
       ).toBeGreaterThanOrEqual(4.5);
       if (state !== "disabled") {
-        expect(
-          contrast(colors.edge, theme.surface),
-          state,
-        ).toBeGreaterThanOrEqual(3);
+        for (const background of [theme.surface, theme.subtle]) {
+          expect(
+            contrast(colors.edge, background),
+            state + " sobre " + background,
+          ).toBeGreaterThanOrEqual(3);
+        }
       }
     }
   }
-  for (const background of [theme.surface, theme.subtle]) {
-    expect(contrast(theme.focus, background)).toBeGreaterThanOrEqual(3);
-  }
 });
 
-test("distingue a borda do botão contornado do fundo interno em hover", () => {
-  const { edge, background } = theme.button.outline.hover;
-  expect(contrast(edge, background)).toBeGreaterThanOrEqual(3);
+test("distingue a borda do botão contornado do fundo interno quando habilitado", () => {
+  for (const [state, colors] of Object.entries(theme.button.outline)) {
+    if (state !== "disabled") {
+      expect(
+        contrast(colors.edge, colors.background),
+        state,
+      ).toBeGreaterThanOrEqual(3);
+    }
+  }
 });
