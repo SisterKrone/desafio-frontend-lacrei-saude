@@ -37,7 +37,7 @@ Quando o servidor estiver pronto, execute no segundo terminal os comandos equiva
 
 ```powershell
 $ErrorActionPreference = 'Stop'
-New-Item -ItemType Directory -Force -Path ./t07-lh | Out-Null
+New-Item -ItemType Directory -Force -Path ./docs/evidencias/t07-lh | Out-Null
 foreach ($route in @('home', 'atendimento')) {
     $url = 'http://127.0.0.1:3487/'
     if ($route -eq 'atendimento') { $url += 'atendimento' }
@@ -47,7 +47,7 @@ foreach ($route in @('home', 'atendimento')) {
                     '--throttling-method=simulate', '--output=html', '--output=json')
         if ($profile -eq 'desktop') { $options += '--preset=desktop' }
         foreach ($i in 1..3) {
-            $base = "./t07-lh/$route-$profile-$i"
+            $base = "./docs/evidencias/t07-lh/$route-$profile-$i"
             pnpm dlx lighthouse@13.8.0 $url @options "--output-path=$base"
             if ($LASTEXITCODE -ne 0) { throw "Falha em $base" }
             $r = Get-Content -Raw -Encoding UTF8 "$base.report.json" | ConvertFrom-Json

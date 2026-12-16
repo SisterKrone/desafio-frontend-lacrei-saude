@@ -1,4 +1,5 @@
-pnpm test
+16/12/2026 | d562074 | pnpm test
+
 
 > lacrei-saude@0.1.0 test <projeto>
 > vitest run
@@ -6,10 +7,9 @@ pnpm test
 
  RUN  v4.1.12 <projeto>
 
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
 
- Test Files  2 passed (2)
-      Tests  5 passed (5)
-   Start at  05:33:02
-   Duration  4.73s (transform 210ms, setup 1.55s, import 1.34s, tests 370ms, environment 4.05s)
-
-Exit code = 0
+ Test Files  9 passed (9)
+      Tests  25 passed (25)
+   Start at  19:53:30
+   Duration  31.46s (transform 737ms, setup 7.79s, import 13.80s, tests 12.70s, environment 23.88s)
