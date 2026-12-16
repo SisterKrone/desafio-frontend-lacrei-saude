@@ -1,0 +1,122 @@
+[
+  {
+    "id": "duarte",
+    "name": "Lívia Duarte",
+    "specialty": "Psicologia",
+    "mode": "Online",
+    "city": "Recife",
+    "state": "PE",
+    "pronouns": "ela/dela",
+    "badges": ["Nome social", "Libras"],
+    "hours": "Terças, das 9h às 12h",
+    "care": "Psicoterapia individual por videochamada."
+  },
+  {
+    "id": "oliveira",
+    "name": "Caio Oliveira",
+    "specialty": "Nutrição",
+    "mode": "Presencial",
+    "city": "São Paulo",
+    "state": "SP",
+    "pronouns": "ele/dele",
+    "badges": ["Nome social", "Acesso sem degraus"],
+    "hours": "Quartas, das 14h às 17h",
+    "care": "Consulta individual em consultório."
+  },
+  {
+    "id": "ribeiro",
+    "name": "Alex Ribeiro",
+    "specialty": "Clínica geral",
+    "mode": "Online",
+    "city": "Belo Horizonte",
+    "state": "MG",
+    "pronouns": "elu/delu",
+    "badges": ["Nome social", "Legendas ao vivo"],
+    "hours": "Segundas, das 8h às 11h",
+    "care": "Teleconsulta por vídeo com legendas."
+  },
+  {
+    "id": "nunes",
+    "name": "Joana Nunes",
+    "specialty": "Ginecologia",
+    "mode": "Presencial",
+    "city": "Salvador",
+    "state": "BA",
+    "pronouns": "ela/dela",
+    "badges": ["Nome social", "Libras"],
+    "hours": "Sextas, das 10h às 13h",
+    "care": "Consulta presencial com opção de acompanhante."
+  },
+  {
+    "id": "torres",
+    "name": "André Torres",
+    "specialty": "Psicologia",
+    "mode": "Presencial",
+    "city": "Manaus",
+    "state": "AM",
+    "pronouns": "ele/dele",
+    "badges": ["Nome social", "Sala silenciosa"],
+    "hours": "Quintas, das 15h às 19h",
+    "care": "Psicoterapia individual ou de casal em consultório."
+  },
+  {
+    "id": "leal",
+    "name": "Marina Leal",
+    "specialty": "Endocrinologia",
+    "mode": "Online",
+    "city": "Curitiba",
+    "state": "PR",
+    "pronouns": "ela/dela",
+    "badges": ["Nome social", "Legendas ao vivo"],
+    "hours": "Terças, das 13h às 16h",
+    "care": "Teleconsulta por vídeo com legendas."
+  },
+  {
+    "id": "lima",
+    "name": "Ravi Lima",
+    "specialty": "Clínica geral",
+    "mode": "Presencial",
+    "city": "Belém",
+    "state": "PA",
+    "pronouns": "ele/dele",
+    "badges": ["Nome social", "Acesso sem degraus"],
+    "hours": "Quartas, das 8h às 12h",
+    "care": "Consulta presencial em unidade de saúde."
+  },
+  {
+    "id": "ferreira",
+    "name": "Bia Ferreira",
+    "specialty": "Nutrição",
+    "mode": "Online",
+    "city": "Fortaleza",
+    "state": "CE",
+    "pronouns": "ela/dela",
+    "badges": ["Nome social", "Libras"],
+    "hours": "Sextas, das 9h às 12h",
+    "care": "Acompanhamento nutricional por videochamada."
+  },
+  {
+    "id": "costa",
+    "name": "Dani Costa",
+    "specialty": "Endocrinologia",
+    "mode": "Presencial",
+    "city": "Goiânia",
+    "state": "GO",
+    "pronouns": "elu/delu",
+    "badges": ["Nome social", "Sala silenciosa"],
+    "hours": "Segundas, das 14h às 17h",
+    "care": "Consulta presencial com opção de acompanhante."
+  },
+  {
+    "id": "rocha",
+    "name": "Luísa Rocha",
+    "specialty": "Ginecologia",
+    "mode": "Online",
+    "city": "Porto Alegre",
+    "state": "RS",
+    "pronouns": "ela/dela",
+    "badges": ["Nome social", "Legendas ao vivo"],
+    "hours": "Quintas, das 10h às 14h",
+    "care": "Orientação individual por videochamada."
+  }
+]
