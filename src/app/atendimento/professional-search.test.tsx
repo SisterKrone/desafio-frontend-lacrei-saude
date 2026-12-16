@@ -111,8 +111,8 @@ test("mantém a busca após falha e só repete a leitura por solicitação", asy
   expect(request).toHaveBeenCalledTimes(3);
 });
 
-test("abre e fecha detalhes pelo teclado sem perder o foco e passa no axe", async () => {
-  const { user, container } = openSearch();
+test("abre e fecha detalhes pelo teclado sem perder o foco", async () => {
+  const { user } = openSearch();
   const trigger = await screen.findByRole("button", {
     name: /Ver detalhes.*Lívia Duarte/,
     expanded: false,
@@ -128,9 +128,21 @@ test("abre e fecha detalhes pelo teclado sem perder o foco e passa no axe", asyn
   expect(panel).toHaveTextContent("Horários ilustrativos");
   expect(panel).toHaveTextContent("Terças, das 9h às 12h");
   expect(panel).toHaveTextContent("Psicoterapia individual por videochamada.");
-  await expectNoAxeViolations(container);
   await user.keyboard(" ");
   expect(trigger).toHaveFocus();
   expect(trigger).toHaveAttribute("aria-expanded", "false");
   expect(panel).not.toBeVisible();
 });
+
+test("passa no axe com os detalhes de uma profissional abertos", async () => {
+  const { user, container } = openSearch();
+  const trigger = await screen.findByRole("button", {
+    name: /Ver detalhes.*Lívia Duarte/,
+    expanded: false,
+  });
+  await user.click(trigger);
+  expect(trigger).toHaveAttribute("aria-expanded", "true");
+  const panel = document.getElementById(trigger.getAttribute("aria-controls")!);
+  expect(panel).toBeVisible();
+  await expectNoAxeViolations(container);
+}, 15_000);
