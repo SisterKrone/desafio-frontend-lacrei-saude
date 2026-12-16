@@ -1,6 +1,6 @@
 # Roteiro do NVDA no Windows
 
-**Ensaio não realizado.** A execução pela pessoa responsável está pendente. Os anúncios abaixo são esperados. A ordem das palavras pode variar conforme o navegador e a configuração do NVDA.
+A pessoa responsável pelo desafio confirmou o [ensaio com NVDA no Windows em 16/12/2026](../evidencias/t06-nvda.md). O relato foi geral, sem resultados por etapa. Os anúncios abaixo são esperados. A ordem das palavras pode variar conforme o navegador e a configuração do NVDA.
 
 ## Preparação
 
@@ -30,7 +30,7 @@
 4. Na lista, confira “Lívia Duarte”, nível 2, Psicologia, ela/dela, Online e Recife, PE. Ative “Ver detalhes de Lívia Duarte”, botão recolhido, com Enter. Espere “Fechar detalhes de Lívia Duarte”, expandido, com foco no mesmo botão. Leia “Horários ilustrativos” e “Forma de atendimento”, nível 3, com seus textos. Volte ao botão e pressione Espaço. Confira o estado recolhido e a ausência desses detalhes na leitura.
 5. Se houver falha no carregamento, espere “Não foi possível carregar os perfis. Verifique sua conexão.” Após restabelecer a conexão, ative “Tentar novamente” com Enter. Confira foco em “Nome ou especialidade” e ouça o resultado da nova tentativa. Se a falha não ocorrer, registre esse passo como não realizado.
 
-## Registro da execução
+## Registro de novas execuções
 
 Registre apenas o que foi ouvido e observado em `docs/evidencias/`. Use uma linha por etapa e layout. Omita nomes de participantes, contatos e outros dados pessoais.
 
