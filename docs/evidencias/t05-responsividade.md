@@ -43,7 +43,7 @@ No Chrome a 100%, o foco por Tab mostrou contorno azul `#28588A` de 2 px em todo
 
 ## Comparação com o levantamento
 
-A comparação lado a lado com o Figma está **pendente de capturas autorizadas**. As medidas abaixo comparam a implementação com o [levantamento do Marsha](../desafio/MARSHA.md). As imagens mostram somente a demonstração.
+As medidas da tabela foram coletadas em `77e8f40`, antes da inclusão do símbolo LS. Os links mostram a [versão com a marca](fidelidade) nas mesmas larguras. O [levantamento do Marsha](../desafio/MARSHA.md) documenta as referências visuais.
 
 | Largura | Início | Atendimento | Área interna do cabeçalho | Altura do rodapé no Início |
 | --- | --- | --- | --- | --- |
@@ -51,7 +51,7 @@ A comparação lado a lado com o Figma está **pendente de capturas autorizadas*
 | 768 | [Início](fidelidade/home-768.png) | [Busca](fidelidade/atendimento-768.png) | 720 × 96 | 215 |
 | 1280 | [Início](fidelidade/home-1280.png) | [Busca](fidelidade/atendimento-1280.png) | 1116 × 96 | 215 |
 
-- **Cabeçalho e rodapé.** O gradiente vai de `#F5FFFB` a branco. A margem é de 24 px no celular e de 162 px em 1440. A marca provisória em texto ocupa o lugar dos arquivos oficiais. O menu reúne os destinos da demonstração. O rodapé empilha os grupos no celular e usa duas colunas a partir de 600 px. Tem menos conteúdo que o institucional, com altura variável e 24 px de espaço interno superior.
+- **Cabeçalho e rodapé.** O gradiente vai de `#F5FFFB` a branco. A margem é de 24 px no celular e de 162 px em 1440. Na revisão medida, a marca aparecia apenas em texto. O menu reúne os destinos da demonstração. O rodapé empilha os grupos no celular e usa duas colunas a partir de 600 px. Tem menos conteúdo que o institucional, com altura variável e 24 px de espaço interno superior.
 - **Layout.** Os estilos começam pelo celular. As regras de largura mínima mostram a navegação e duas colunas de perfis em 600 px. Em 1024 px os filtros passam para uma linha e os perfis para três colunas. Em 1200 px aumentam o recuo dos cartões e a fonte dos nomes. Cores, tipografia, espaços, raios, sombra, dimensões de referência e pontos de quebra ficam em [tokens](../../src/styles/tokens.ts) e [tema](../../src/styles/theme.ts).
 - **Botões.** As ações do Início usam Nunito 700, corpo 18, entrelinha 27, raio 8 e altura mínima 48. A largura acompanha a coluna no celular e no tablet. No desktop acompanha o texto. A altura mínima e a centralização permitem quebrar linhas sem fixar o recuo vertical. Os botões de detalhes têm recuo horizontal menor para acomodar o ícone.
 - **Estados.** Nos dois estilos de ação do Início foram conferidos o padrão, o foco com Tab, a passagem do ponteiro e o pressionamento. O foco externo usa `#28588A` com 2 px de espessura e 2 px de afastamento. O hover contornado usa texto `#014C37`, fundo `#B2DFD0` e borda `#007756`. O texto verde no gradiente usa `#007756`, conforme o [ADR 0007](../adr/0007-contraste.md). Para inspecionar o estado desabilitado, foi aplicado temporariamente o atributo `disabled` a “Limpar filtros” e “Tentar novamente” no navegador. Ambos usaram texto `#515151` e borda `#CFCFCF`, com fundo branco no contornado e cinza no sólido.

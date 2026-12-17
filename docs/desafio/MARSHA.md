@@ -40,4 +40,4 @@ O foco acrescenta uma moldura de raio 12 com borda interna de 2 em #28588A e rec
 - **Espaços → Estilo → Base Space Scale**. Escala de 2, 4, 8, 12, 16, 24, 32, 40, 48 e 56. Espaços de layout de 64, 96 e 128.
 - **Pontos de quebra → Estilo → Breakpoint**. Mobile até 599, com mudanças em 360, 414 e 480. Tablet de 600 a 1023, subdivisões em 768, 912 e 992. Desktop a partir de 1024, subdivisões em 1280, 1440 e 1920. O grid XL começa em 1200. Bases de referência de 375, 768 e 1440.
 
-As [capturas da implementação](../evidencias/marca) registram as duas rotas a 360, 768 e 1280 px. A comparação lado a lado com o Figma foi dispensada nesta entrega. A inspeção documenta as referências usadas e não comprova igualdade visual.
+As [capturas da implementação](../evidencias/fidelidade) registram as duas rotas a 360, 768 e 1280 px. A comparação lado a lado com o Figma foi dispensada nesta entrega. A inspeção documenta as referências usadas e não comprova igualdade visual.

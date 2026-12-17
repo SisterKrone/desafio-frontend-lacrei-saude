@@ -10,6 +10,8 @@ Em 16/12/2026 (horário de Brasília), o [PR #2](https://github.com/SisterKrone/
 
 A [busca de atendimento](https://desafio-frontend-lacrei-saude.vercel.app/atendimento) está disponível sem login. Consulte a [verificação em produção](docs/evidencias/producao-63d537a.md) e os [relatórios do Lighthouse em HTML e JSON](docs/evidencias/lighthouse-63d537a.zip).
 
+O [glossário](GLOSSARY.md) explica os termos usados na busca e nos perfis.
+
 ## Stack e escolhas
 
 - Next.js 16 e React 19 com [App Router](docs/adr/0001-app-router.md) compartilham a navegação entre páginas estáticas. TypeScript em modo estrito verifica o contrato dos perfis e as propriedades dos componentes.
@@ -52,9 +54,7 @@ O último comando serve o build em [localhost:3000](http://localhost:3000/). O [
 
 Use `pnpm test` para uma execução, `pnpm test:watch` durante o desenvolvimento e `pnpm test:coverage` para gerar a cobertura.
 
-Em 16/12/2026, **25 testes passaram em nove arquivos em duas execuções consecutivas**. A [execução de confirmação em `d562074`](docs/evidencias/testes.txt) também passou. A [validação em cópia limpa de `26a5a16`](docs/evidencias/t07-estabilidade.md) confirmou a instalação. Após o ajuste da suíte, lint, verificação de tipos e build também passaram.
-
-Na [rodada anterior em `e486a25`](docs/evidencias/t07-testes.txt), dois testes da busca ultrapassaram 5 s. A suíte agora usa até dois workers. A análise do axe com os detalhes abertos ganhou um teste separado com limite de 15 s. Os testes de interação mantêm o limite de 5 s. O jsdom emitiu um aviso sobre a falta de suporte a canvas. A avaliação do contraste renderizado continua pendente.
+Os [25 testes em nove arquivos](docs/evidencias/testes.txt) passaram em 16/12/2026 na revisão `d562074`. A [CI de `63d537a`](https://github.com/SisterKrone/desafio-frontend-lacrei-saude/actions/runs/49953423168) também passou. Consulte o [registro de estabilidade da suíte](docs/evidencias/t07-estabilidade.md) para os ajustes de tempo e as limitações do jsdom.
 
 | Arquivo | Comportamento verificado | Resultado final |
 | --- | --- | ---: |
@@ -72,18 +72,7 @@ Na [rodada anterior em `e486a25`](docs/evidencias/t07-testes.txt), dois testes d
 
 - **Teclado e axe** · O [percurso automatizado no Chrome](docs/acessibilidade/teclado.md) em `16b2447` verificou navegação, histórico, menu, perguntas, filtros, detalhes e recuperação de erro. O [axe em 11 estados](docs/evidencias/t06-browser.json) encontrou zero violações. O contraste sobre o gradiente foi inconclusivo e exigiu [cálculo separado](docs/evidencias/t06-contraste.md). A [regressão em e486a25](docs/evidencias/t07-build.md) repetiu as verificações no navegador.
 - **Leitor de tela** · A pessoa responsável pelo desafio testou com NVDA no Windows e [não relatou problemas](docs/evidencias/t06-nvda.md). O relato geral não especifica navegador, revisão ou etapas. Os anúncios descritos no [roteiro](docs/acessibilidade/roteiro-leitor-de-tela.md) são expectativas para conferência.
-- **Lighthouse 13.8.0** · Medianas de três execuções por rota e perfil no build de produção local de `e486a25`. A primeira execução desktop do Início marcou 69 em desempenho, seguida por duas de 100. As três entraram no cálculo. Consulte o [método e as notas individuais](docs/evidencias/t07-lighthouse.md) e os [relatórios HTML e JSON](docs/evidencias/t07-lighthouse.zip).
-
-| Rota | Desempenho mobile | Desempenho desktop | Acessibilidade mobile | Acessibilidade desktop |
-| --- | ---: | ---: | ---: | ---: |
-| `/` | 100 | 100 | 100 | 100 |
-| `/atendimento` | 99 | 99 | 100 | 100 |
-
-Para repetir com Chrome instalado e `pnpm start` ativo, rode em outro terminal o comando abaixo. Troque a rota e o nome do arquivo em cada execução. Acrescente `--preset=desktop` para desktop. Repita três vezes por combinação e use o valor central de cada categoria após ordenar as notas.
-
-```sh
-pnpm dlx lighthouse@13.8.0 http://localhost:3000/ --only-categories=performance,accessibility --output=html --output=json --output-path=docs/evidencias/home-mobile-1
-```
+- **Lighthouse local** · O [relatório de `e486a25`](docs/evidencias/t07-lighthouse.md) explica como repetir as medições, registra a variação no desktop e inclui os [12 pares de relatórios locais](docs/evidencias/t07-lighthouse.zip).
 
 ### Lighthouse em produção · 16/12/2026
 
@@ -125,7 +114,7 @@ A [versão publicada](docs/evidencias/producao-63d537a.md) usa o símbolo LS na 
 - **Cabeçalho** · Abaixo de 600 px, aparece [apenas o nome](docs/evidencias/t09header320.png). A partir de 600 px, o [símbolo LS fica ao lado do nome](docs/evidencias/t09header1280.png).
 - **Rodapé** · No celular, aparecem o símbolo e o nome. No [desktop](docs/evidencias/t09footer1280.png), o nome ocupa duas linhas ao lado do símbolo.
 
-O [componente da marca](src/components/site-links.tsx) usa `next/image` com texto alternativo vazio para o símbolo decorativo e mantém o nome em texto. A composição foi montada em código a partir das [referências do Marsha](docs/desafio/MARSHA.md). As [capturas das duas páginas](docs/evidencias/marca) mostram o resultado a 360, 768 e 1280 px. A comparação lado a lado com o Figma foi dispensada nesta entrega.
+O [componente da marca](src/components/site-links.tsx) usa `next/image` com texto alternativo vazio para o símbolo decorativo e mantém o nome em texto. A composição foi montada em código a partir das [referências do Marsha](docs/desafio/MARSHA.md). As [capturas das duas páginas](docs/evidencias/fidelidade) mostram o resultado a 360, 768 e 1280 px. A comparação lado a lado com o Figma foi dispensada nesta entrega.
 
 ## Uso de IA e Refatoração
 
@@ -143,4 +132,4 @@ O Codex e agentes de revisão ajudaram a especificar a jornada, implementar comp
 | [docs](docs) | Requisitos, decisões, roteiros e evidências |
 
 - Conferir o contraste renderizado no navegador e investigar a variação de desempenho do Início no Lighthouse desktop local.
-- Acompanhar os tempos da suíte na CI e reavaliar a atualização do ESLint 9 quando os plugins de React e acessibilidade admitirem a próxima versão.
+- Acompanhar o tempo dos testes de acessibilidade na CI.
