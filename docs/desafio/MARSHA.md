@@ -1,13 +1,13 @@
 # Referências visuais do Marsha
 
-Consulta de 14/12/2026 ao [Guia de Estilo Marsha P. Johnson](https://www.figma.com/design/P4fEHULnr9okeGIT7p3P0G/Guia-de-Estilo---Marsha-P.-Johnson), em modo de leitura. Medidas em pixels CSS. Os quadros descrevem o produto institucional. A demonstração usará apenas as rotas, ações e informações previstas no [desafio](../desafio/ENUNCIADO.md).
+Consulta de 14/12/2026 ao [Guia de Estilo Marsha P. Johnson](https://www.figma.com/design/P4fEHULnr9okeGIT7p3P0G/Guia-de-Estilo---Marsha-P.-Johnson), em modo de leitura. Medidas em pixels CSS. Os quadros descrevem o produto institucional. A demonstração usa apenas as rotas, ações e informações previstas no [desafio](../desafio/ENUNCIADO.md).
 
 ## Header e Footer
 
 | Camada institucional | Referência | Observação |
 | --- | --- | --- |
 | Header-Institucional-Desktop | 1440 × 96 | Recuo vertical 24, laterais 162, conteúdo 1116. Marca à esquerda, ações separadas por 24 à direita. O espaço de 420 entre grupos pertence a este exemplo. |
-| Header-Institucional-Mobile | 375 × 96 | Recuo 24, logotipo à esquerda e ações à direita. A demonstração terá menu acessível no lugar dos controles de conta. |
+| Header-Institucional-Mobile | 375 × 96 | Recuo 24, logotipo à esquerda e ações à direita. A demonstração tem menu acessível no lugar dos controles de conta. |
 | Footer-Desktop-Institucional | 1440 × 531 | Laterais 162. Marca e grupos de links lado a lado. Separação de 24 entre título e lista e de 8 entre itens. |
 | Footer-Mobile-Institucional | 375 × 932 | Laterais 24, área útil 327. Dois grupos lado a lado no topo, demais seções abaixo. |
 
@@ -15,9 +15,9 @@ A altura do rodapé depende do conteúdo. Ambas as versões têm fundo branco, f
 
 Em **Logo e branding → Logo - Desktop e Mobile**, o cabeçalho desktop usa símbolo e nome na horizontal. O mobile usa apenas o nome. O rodapé desktop usa símbolo e nome em duas linhas.
 
-Na versão publicada em `7cf7eda`, o cabeçalho e o rodapé exibem apenas o nome em texto. A [revisão local](../../README.md#identidade-visual) usa o símbolo LS do favicon fornecido pela pessoa responsável pelo desafio. A composição com o nome foi montada em código. A exportação da marca completa do guia continua indisponível e a comparação lado a lado com o Figma permanece pendente.
+A [versão publicada em `63d537a`](../evidencias/producao-63d537a.md) combina o símbolo LS do favicon fornecido pela pessoa responsável pelo desafio com o nome em texto. A [composição da marca](../../README.md#identidade-visual) foi montada em código a partir das referências do guia.
 
-No cabeçalho, a revisão local exibe [apenas o nome abaixo de 600 px](../evidencias/t09header320.png) e [símbolo e nome na horizontal a partir de 600 px](../evidencias/t09header1280.png). O rodapé móvel reúne símbolo e nome. No [rodapé desktop](../evidencias/t09footer1280.png), o nome ocupa duas linhas ao lado do símbolo.
+O cabeçalho exibe [apenas o nome abaixo de 600 px](../evidencias/t09header320.png) e [símbolo e nome na horizontal a partir de 600 px](../evidencias/t09header1280.png). O rodapé móvel reúne símbolo e nome. No [rodapé desktop](../evidencias/t09footer1280.png), o nome ocupa duas linhas ao lado do símbolo.
 
 ## Button → Estilos → ButtonDefault
 
@@ -40,4 +40,4 @@ O foco acrescenta uma moldura de raio 12 com borda interna de 2 em #28588A e rec
 - **Espaços → Estilo → Base Space Scale**. Escala de 2, 4, 8, 12, 16, 24, 32, 40, 48 e 56. Espaços de layout de 64, 96 e 128.
 - **Pontos de quebra → Estilo → Breakpoint**. Mobile até 599, com mudanças em 360, 414 e 480. Tablet de 600 a 1023, subdivisões em 768, 912 e 992. Desktop a partir de 1024, subdivisões em 1280, 1440 e 1920. O grid XL começa em 1200. Bases de referência de 375, 768 e 1440.
 
-A inspeção não substitui a comparação da implementação a 360, 768 e 1280 px. Não há captura do arquivo privado anexada a este registro.
+As [capturas da implementação](../evidencias/fidelidade) registram as duas rotas a 360, 768 e 1280 px. A comparação lado a lado com o Figma foi dispensada nesta entrega. A inspeção documenta as referências usadas e não comprova igualdade visual.
