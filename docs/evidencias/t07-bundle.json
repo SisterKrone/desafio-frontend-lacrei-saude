@@ -1,0 +1,165 @@
+{
+  "chrome": "159.0.8154.107",
+  "routes": [
+    {
+      "path": "/",
+      "cssBytes": 7922,
+      "before": true,
+      "jsEncoded": 161888,
+      "jsDecoded": 524496,
+      "weights": [
+        "400",
+        "700"
+      ],
+      "lcp": "H1",
+      "preloads": [
+        "font",
+        "script"
+      ],
+      "media": 0,
+      "assets": [
+        {
+          "file": "nunito_latin_wght_normal-s.p.1wzrasd95pxo_.woff2",
+          "encoded": 39128,
+          "decoded": 39128
+        },
+        {
+          "file": "0yqezth9r-f7j.css",
+          "encoded": 409,
+          "decoded": 409
+        },
+        {
+          "file": "3b2e2hlmp0878.js",
+          "encoded": 1980,
+          "decoded": 5361
+        },
+        {
+          "file": "2mq-pu4_mzyzw.js",
+          "encoded": 7684,
+          "decoded": 28724
+        },
+        {
+          "file": "2kditb2q_1a8m.js",
+          "encoded": 47518,
+          "decoded": 170912
+        },
+        {
+          "file": "0rv3z29efv-iz.js",
+          "encoded": 72258,
+          "decoded": 229533
+        },
+        {
+          "file": "turbopack-2lihmh2pdnr2x.js",
+          "encoded": 4165,
+          "decoded": 10548
+        },
+        {
+          "file": "32y63b1m6kmkh.js",
+          "encoded": 6346,
+          "decoded": 21650
+        },
+        {
+          "file": "3wgkd295ic7fy.js",
+          "encoded": 15114,
+          "decoded": 38441
+        },
+        {
+          "file": "180gzmls6dudm.js",
+          "encoded": 915,
+          "decoded": 1899
+        },
+        {
+          "file": "0ydcwlp951o0o.js",
+          "encoded": 2292,
+          "decoded": 6349
+        },
+        {
+          "file": "3tnp0o7u9j4ve.js",
+          "encoded": 3616,
+          "decoded": 11079
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/atendimento",
+      "cssBytes": 6113,
+      "before": true,
+      "jsEncoded": 161888,
+      "jsDecoded": 524496,
+      "weights": [
+        "400",
+        "700"
+      ],
+      "lcp": "H1",
+      "preloads": [
+        "font",
+        "script"
+      ],
+      "media": 0,
+      "assets": [
+        {
+          "file": "nunito_latin_wght_normal-s.p.1wzrasd95pxo_.woff2",
+          "encoded": 39128,
+          "decoded": 39128
+        },
+        {
+          "file": "0yqezth9r-f7j.css",
+          "encoded": 409,
+          "decoded": 409
+        },
+        {
+          "file": "3b2e2hlmp0878.js",
+          "encoded": 1980,
+          "decoded": 5361
+        },
+        {
+          "file": "2mq-pu4_mzyzw.js",
+          "encoded": 7684,
+          "decoded": 28724
+        },
+        {
+          "file": "2kditb2q_1a8m.js",
+          "encoded": 47518,
+          "decoded": 170912
+        },
+        {
+          "file": "turbopack-2lihmh2pdnr2x.js",
+          "encoded": 4165,
+          "decoded": 10548
+        },
+        {
+          "file": "0rv3z29efv-iz.js",
+          "encoded": 72258,
+          "decoded": 229533
+        },
+        {
+          "file": "32y63b1m6kmkh.js",
+          "encoded": 6346,
+          "decoded": 21650
+        },
+        {
+          "file": "3wgkd295ic7fy.js",
+          "encoded": 15114,
+          "decoded": 38441
+        },
+        {
+          "file": "180gzmls6dudm.js",
+          "encoded": 915,
+          "decoded": 1899
+        },
+        {
+          "file": "3tnp0o7u9j4ve.js",
+          "encoded": 3616,
+          "decoded": 11079
+        },
+        {
+          "file": "0ydcwlp951o0o.js",
+          "encoded": 2292,
+          "decoded": 6349
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

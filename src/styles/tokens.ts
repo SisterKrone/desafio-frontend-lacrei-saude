@@ -15,6 +15,8 @@ export const colors = {
 } as const;
 
 export const space = {
+  hairline: "2px",
+  tiny: "0.25rem",
   xxs: "0.5rem",
   xs: "0.75rem",
   sm: "1rem",
@@ -32,6 +34,8 @@ export const type = {
   small: "0.875rem",
   base: "1rem",
   lead: "1.125rem",
+  subtitle: "1.5rem",
+  headline: "2.5rem",
   title: "2rem",
   display: "3rem",
   tight: 1.2,
@@ -44,3 +48,9 @@ export const breakpoint = {
 } as const;
 export const radius = { button: "8px", focus: "12px" } as const;
 export const shadow = { medium: "0 5px 10px 0 rgb(0 0 0 / 30%)" } as const;
+
+export const size = {
+  container: "1116px",
+  target: "44px",
+  control: "3rem",
+} as const;

@@ -1,4 +1,6 @@
 import type { ReactNode } from "react";
+import { Header } from "../components/header";
+import { Footer } from "../components/footer";
 import localFont from "next/font/local";
 import { StyledComponentsRegistry } from "../styles/registry";
 
@@ -13,7 +15,13 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="pt-BR" className={nunito.variable}>
       <body>
-        <StyledComponentsRegistry>{children}</StyledComponentsRegistry>
+        <StyledComponentsRegistry>
+          <Header />
+          <main id="conteudo" tabIndex={-1}>
+            {children}
+          </main>
+          <Footer />
+        </StyledComponentsRegistry>
       </body>
     </html>
   );

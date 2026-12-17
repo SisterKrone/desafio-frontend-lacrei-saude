@@ -1,0 +1,1398 @@
+{
+  "date": "2026-12-16",
+  "base": "16b2447",
+  "chrome": "159.0.8154.107",
+  "reducedMotion": true,
+  "checks": [
+    {
+      "name": "/",
+      "data": {
+        "width": 1280,
+        "status": 200
+      }
+    },
+    {
+      "name": "Estrutura",
+      "data": {
+        "lang": "pt-BR",
+        "title": "Início | Desafio Lacrei Saúde",
+        "headings": "12333233323333",
+        "current": "/",
+        "nav": [
+          "Principal",
+          "Rodapé"
+        ],
+        "regions": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Pular para o conteúdo",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "conteudo",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Buscar atendimento",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Conhecer nossa missão",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "titulo-missao",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Para quem é a Lacrei Saúde?",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Space",
+      "data": {
+        "target": "Para quem é a Lacrei Saúde?",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Para quem é a Lacrei Saúde?",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Para quem é a Lacrei Saúde?",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Preciso criar uma conta?",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Space",
+      "data": {
+        "target": "Preciso criar uma conta?",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Preciso criar uma conta?",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Preciso criar uma conta?",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Como encontro atendimento online?",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Space",
+      "data": {
+        "target": "Como encontro atendimento online?",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Como encontro atendimento online?",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Como encontro atendimento online?",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Posso marcar uma consulta?",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Space",
+      "data": {
+        "target": "Posso marcar uma consulta?",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Posso marcar uma consulta?",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Posso marcar uma consulta?",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Lacrei Saúde",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Shift+Tab",
+      "data": {
+        "target": "Posso marcar uma consulta?",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Lacrei Saúde",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Início",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Buscar atendimento",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Status",
+      "data": "10 profissionais encontrados"
+    },
+    {
+      "name": "/",
+      "data": {
+        "width": 1280,
+        "status": 200
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Pular para o conteúdo",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Lacrei Saúde",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Início",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Buscar atendimento",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Buscar atendimento",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Status",
+      "data": "10 profissionais encontrados"
+    },
+    {
+      "name": "/",
+      "data": {
+        "width": 375,
+        "status": 200
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Pular para o conteúdo",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Lacrei Saúde",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Menu",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Buscar atendimento",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Shift+Tab",
+      "data": {
+        "target": "Menu",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Space",
+      "data": {
+        "target": "Menu",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Início",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Escape",
+      "data": {
+        "target": "Menu",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Menu",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Início",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Buscar atendimento",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Status",
+      "data": "10 profissionais encontrados"
+    },
+    {
+      "name": "Estrutura",
+      "data": {
+        "lang": "pt-BR",
+        "title": "Buscar atendimento | Desafio Lacrei Saúde",
+        "headings": "12222222222",
+        "current": "/atendimento",
+        "nav": [
+          "Principal",
+          "Rodapé"
+        ],
+        "regions": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Menu após navegar",
+      "data": "fechado"
+    },
+    {
+      "name": "Estrutura",
+      "data": {
+        "lang": "pt-BR",
+        "title": "Início | Desafio Lacrei Saúde",
+        "headings": "12333233323333",
+        "current": "/",
+        "nav": [
+          "Principal",
+          "Rodapé"
+        ],
+        "regions": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Voltar",
+      "data": "/"
+    },
+    {
+      "name": "Status",
+      "data": "10 profissionais encontrados"
+    },
+    {
+      "name": "Estrutura",
+      "data": {
+        "lang": "pt-BR",
+        "title": "Buscar atendimento | Desafio Lacrei Saúde",
+        "headings": "12222222222",
+        "current": "/atendimento",
+        "nav": [
+          "Principal",
+          "Rodapé"
+        ],
+        "regions": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Avançar",
+      "data": "/atendimento"
+    },
+    {
+      "name": "/atendimento",
+      "data": {
+        "width": 375,
+        "status": 200
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Pular para o conteúdo",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Lacrei Saúde",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Menu",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Menu",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Início",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Estrutura",
+      "data": {
+        "lang": "pt-BR",
+        "title": "Início | Desafio Lacrei Saúde",
+        "headings": "12333233323333",
+        "current": "/",
+        "nav": [
+          "Principal",
+          "Rodapé"
+        ],
+        "regions": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "/atendimento",
+      "data": {
+        "width": 1280,
+        "status": 200
+      }
+    },
+    {
+      "name": "Status",
+      "data": "10 profissionais encontrados"
+    },
+    {
+      "name": "Estrutura",
+      "data": {
+        "lang": "pt-BR",
+        "title": "Buscar atendimento | Desafio Lacrei Saúde",
+        "headings": "12222222222",
+        "current": "/atendimento",
+        "nav": [
+          "Principal",
+          "Rodapé"
+        ],
+        "regions": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Pular para o conteúdo",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "conteudo",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Nome ou especialidade",
+        "match": true,
+        "value": "",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Status",
+      "data": "2 profissionais encontrados"
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Especialidade",
+        "match": true,
+        "value": "",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "ArrowDown",
+      "data": {
+        "target": "Especialidade",
+        "match": true,
+        "value": "Clínica geral",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Modalidade",
+        "match": true,
+        "value": "",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "ArrowDown",
+      "data": {
+        "target": "Modalidade",
+        "match": true,
+        "value": "Online",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Status",
+      "data": "1 profissional encontrado"
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Limpar filtros",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Nome ou especialidade",
+        "match": true,
+        "value": "",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Status",
+      "data": "10 profissionais encontrados"
+    },
+    {
+      "name": "Status",
+      "data": "Nenhum profissional encontrado"
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Especialidade",
+        "match": true,
+        "value": "",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Modalidade",
+        "match": true,
+        "value": "",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Limpar filtros",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Space",
+      "data": {
+        "target": "Nome ou especialidade",
+        "match": true,
+        "value": "",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Especialidade",
+        "match": true,
+        "value": "",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Modalidade",
+        "match": true,
+        "value": "",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Limpar filtros",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Ver detalhes de Lívia Duarte",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Fechar detalhes de Lívia Duarte",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Ver detalhes de Caio Oliveira",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Fechar detalhes de Caio Oliveira",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Ver detalhes de Alex Ribeiro",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Fechar detalhes de Alex Ribeiro",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Ver detalhes de Joana Nunes",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Fechar detalhes de Joana Nunes",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Ver detalhes de André Torres",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Fechar detalhes de André Torres",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Ver detalhes de Marina Leal",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Fechar detalhes de Marina Leal",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Ver detalhes de Ravi Lima",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Fechar detalhes de Ravi Lima",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Ver detalhes de Bia Ferreira",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Fechar detalhes de Bia Ferreira",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Ver detalhes de Dani Costa",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Fechar detalhes de Dani Costa",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Ver detalhes de Luísa Rocha",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Fechar detalhes de Luísa Rocha",
+        "match": true,
+        "expanded": "true",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Estrutura",
+      "data": {
+        "lang": "pt-BR",
+        "title": "Buscar atendimento | Desafio Lacrei Saúde",
+        "headings": "1233233233233233233233233233233",
+        "current": "/atendimento",
+        "nav": [
+          "Principal",
+          "Rodapé"
+        ],
+        "regions": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Space",
+      "data": {
+        "target": "Ver detalhes de Luísa Rocha",
+        "match": true,
+        "expanded": "false",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "/atendimento",
+      "data": {
+        "width": 375,
+        "status": 200
+      }
+    },
+    {
+      "name": "Status",
+      "data": "Carregando profissionais…"
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Pular para o conteúdo",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "conteudo",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Nome ou especialidade",
+        "match": true,
+        "value": "",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Status",
+      "data": "Não foi possível carregar os perfis. Verifique sua conexão."
+    },
+    {
+      "name": "Foco após erro",
+      "data": "Nome ou especialidade"
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Especialidade",
+        "match": true,
+        "value": "",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Modalidade",
+        "match": true,
+        "value": "",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Limpar filtros",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Tentar novamente",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "Nome ou especialidade",
+        "match": true,
+        "value": "",
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Status",
+      "data": "10 profissionais encontrados"
+    },
+    {
+      "name": "Foco após recuperação",
+      "data": "Nome ou especialidade"
+    },
+    {
+      "name": "/inexistente",
+      "data": {
+        "width": 1280,
+        "status": 404
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Pular para o conteúdo",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Enter",
+      "data": {
+        "target": "conteudo",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Tab",
+      "data": {
+        "target": "Voltar ao início",
+        "match": true,
+        "outline": "2px",
+        "visible": true
+      }
+    },
+    {
+      "name": "Estrutura",
+      "data": {
+        "lang": "pt-BR",
+        "title": "Início | Desafio Lacrei Saúde",
+        "headings": "12333233323333",
+        "current": "/",
+        "nav": [
+          "Principal",
+          "Rodapé"
+        ],
+        "regions": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "audits": [
+    {
+      "state": "Início",
+      "path": "/",
+      "width": 1280,
+      "axe": "4.14.1",
+      "passes": 37,
+      "inapplicable": 53,
+      "violationCount": 0,
+      "violations": [],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "targets": [
+            ".header__Bar-sc-8750a8cd-1 > .site-links__Wordmark-sc-a0f600a8-1.eotWNY[href=\"/\"]",
+            "a[aria-current=\"page\"]",
+            "#principal > .site-links__SiteLink-sc-a0f600a8-0.cHufli[href$=\"atendimento\"]"
+          ]
+        }
+      ]
+    },
+    {
+      "state": "Perguntas abertas",
+      "path": "/",
+      "width": 1280,
+      "axe": "4.14.1",
+      "passes": 37,
+      "inapplicable": 53,
+      "violationCount": 0,
+      "violations": [],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "targets": [
+            ".header__Bar-sc-8750a8cd-1 > .site-links__Wordmark-sc-a0f600a8-1.eotWNY[href=\"/\"]",
+            "a[aria-current=\"page\"]",
+            "#principal > .site-links__SiteLink-sc-a0f600a8-0.cHufli[href$=\"atendimento\"]"
+          ]
+        }
+      ]
+    },
+    {
+      "state": "Menu aberto",
+      "path": "/",
+      "width": 375,
+      "axe": "4.14.1",
+      "passes": 37,
+      "inapplicable": 53,
+      "violationCount": 0,
+      "violations": [],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "targets": [
+            ".header__Bar-sc-8750a8cd-1 > .site-links__Wordmark-sc-a0f600a8-1.eotWNY[href=\"/\"]",
+            "a[aria-current=\"page\"]",
+            "#principal > .site-links__SiteLink-sc-a0f600a8-0.cHufli[href$=\"atendimento\"]"
+          ]
+        }
+      ]
+    },
+    {
+      "state": "Busca no celular",
+      "path": "/atendimento",
+      "width": 375,
+      "axe": "4.14.1",
+      "passes": 42,
+      "inapplicable": 48,
+      "violationCount": 0,
+      "violations": [],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "targets": [
+            ".header__Bar-sc-8750a8cd-1 > .site-links__Wordmark-sc-a0f600a8-1.eotWNY[href=\"/\"]"
+          ]
+        }
+      ]
+    },
+    {
+      "state": "Menu aberto na busca",
+      "path": "/atendimento",
+      "width": 375,
+      "axe": "4.14.1",
+      "passes": 42,
+      "inapplicable": 48,
+      "violationCount": 0,
+      "violations": [],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "targets": [
+            ".header__Bar-sc-8750a8cd-1 > .site-links__Wordmark-sc-a0f600a8-1.eotWNY[href=\"/\"]",
+            "#principal > .site-links__SiteLink-sc-a0f600a8-0.cHufli[href=\"/\"]",
+            "a[aria-current=\"page\"]"
+          ]
+        }
+      ]
+    },
+    {
+      "state": "Busca",
+      "path": "/atendimento",
+      "width": 1280,
+      "axe": "4.14.1",
+      "passes": 42,
+      "inapplicable": 48,
+      "violationCount": 0,
+      "violations": [],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "targets": [
+            ".header__Bar-sc-8750a8cd-1 > .site-links__Wordmark-sc-a0f600a8-1.eotWNY[href=\"/\"]",
+            "#principal > .site-links__SiteLink-sc-a0f600a8-0.cHufli[href=\"/\"]",
+            "a[aria-current=\"page\"]"
+          ]
+        }
+      ]
+    },
+    {
+      "state": "Sem resultados",
+      "path": "/atendimento",
+      "width": 1280,
+      "axe": "4.14.1",
+      "passes": 39,
+      "inapplicable": 51,
+      "violationCount": 0,
+      "violations": [],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "targets": [
+            ".header__Bar-sc-8750a8cd-1 > .site-links__Wordmark-sc-a0f600a8-1.eotWNY[href=\"/\"]",
+            "#principal > .site-links__SiteLink-sc-a0f600a8-0.cHufli[href=\"/\"]",
+            "a[aria-current=\"page\"]"
+          ]
+        }
+      ]
+    },
+    {
+      "state": "Detalhes abertos",
+      "path": "/atendimento",
+      "width": 1280,
+      "axe": "4.14.1",
+      "passes": 42,
+      "inapplicable": 48,
+      "violationCount": 0,
+      "violations": [],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "targets": [
+            ".header__Bar-sc-8750a8cd-1 > .site-links__Wordmark-sc-a0f600a8-1.eotWNY[href=\"/\"]",
+            "#principal > .site-links__SiteLink-sc-a0f600a8-0.cHufli[href=\"/\"]",
+            "a[aria-current=\"page\"]"
+          ]
+        }
+      ]
+    },
+    {
+      "state": "Carregando",
+      "path": "/atendimento",
+      "width": 375,
+      "axe": "4.14.1",
+      "passes": 39,
+      "inapplicable": 51,
+      "violationCount": 0,
+      "violations": [],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "targets": [
+            ".header__Bar-sc-8750a8cd-1 > .site-links__Wordmark-sc-a0f600a8-1.eotWNY[href=\"/\"]"
+          ]
+        }
+      ]
+    },
+    {
+      "state": "Erro",
+      "path": "/atendimento",
+      "width": 375,
+      "axe": "4.14.1",
+      "passes": 39,
+      "inapplicable": 51,
+      "violationCount": 0,
+      "violations": [],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "targets": [
+            ".header__Bar-sc-8750a8cd-1 > .site-links__Wordmark-sc-a0f600a8-1.eotWNY[href=\"/\"]"
+          ]
+        }
+      ]
+    },
+    {
+      "state": "Nova tentativa",
+      "path": "/atendimento",
+      "width": 375,
+      "axe": "4.14.1",
+      "passes": 42,
+      "inapplicable": 48,
+      "violationCount": 0,
+      "violations": [],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "targets": [
+            ".header__Bar-sc-8750a8cd-1 > .site-links__Wordmark-sc-a0f600a8-1.eotWNY[href=\"/\"]"
+          ]
+        }
+      ]
+    }
+  ]
+}

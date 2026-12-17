@@ -1,4 +1,12 @@
-import { colors as c, space, type, breakpoint, radius, shadow } from "./tokens";
+import {
+  colors as c,
+  space,
+  type,
+  breakpoint,
+  size,
+  radius,
+  shadow,
+} from "./tokens";
 const solid = (background: string) => ({
   background,
   text: c.white,
@@ -6,6 +14,10 @@ const solid = (background: string) => ({
 });
 export const theme = {
   space,
+  size,
+  soft: c.soft,
+  outline: c.hover,
+  divider: c.soft,
   type,
   breakpoint,
   radius,
@@ -14,7 +26,13 @@ export const theme = {
   surface: c.white,
   subtle: c.subtle,
   focus: c.focus,
-  text: { heading: c.heading, body: c.body, muted: c.muted, accent: c.hover },
+  text: {
+    strong: c.pressed,
+    heading: c.heading,
+    body: c.body,
+    muted: c.muted,
+    accent: c.hover,
+  },
   button: {
     solid: {
       default: solid(c.accent),
