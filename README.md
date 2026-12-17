@@ -6,7 +6,9 @@ A página inicial apresenta a missão da Lacrei Saúde e leva à busca por nome,
 
 [Abrir o site na Vercel](https://desafio-frontend-lacrei-saude.vercel.app/) · [Conferir os 12 requisitos](docs/entrega/CHECKLIST.md)
 
-A [publicação verificada em 15/12/2026](docs/evidencias/t01-producao.md) corresponde à página inicial provisória de `28f36db`. A publicação e a auditoria pública das duas páginas completas estão pendentes. Para avaliar a busca, use a versão local.
+Em 16/12/2026, o [PR #1](https://github.com/SisterKrone/desafio-frontend-lacrei-saude/pull/1) entrou em `main` no commit [`7cf7eda`](https://github.com/SisterKrone/desafio-frontend-lacrei-saude/commit/7cf7eda). A [CI](https://github.com/SisterKrone/desafio-frontend-lacrei-saude/actions/runs/49949575795) e o deploy na Vercel passaram. A [busca de atendimento](https://desafio-frontend-lacrei-saude.vercel.app/atendimento) está disponível sem login. Consulte a [jornada pública](docs/evidencias/t09-jornada.md) e o [Lighthouse em produção](docs/evidencias/t09-lighthouse.md).
+
+Essa publicação usa o nome em texto. A [revisão local da marca](#identidade-visual) ainda não foi publicada.
 
 ## Stack e escolhas
 
@@ -16,7 +18,7 @@ A [publicação verificada em 15/12/2026](docs/evidencias/t01-producao.md) corre
 
 ## Como rodar localmente
 
-Use Node.js 24 e pnpm 10.12.4. Na raiz da cópia que contém as duas páginas, execute os comandos abaixo. A aplicação dispensa variáveis de ambiente e serviços externos.
+Use Node.js 24 e pnpm 10.12.4. Na raiz do projeto, execute os comandos abaixo. A aplicação dispensa variáveis de ambiente e serviços externos.
 
 ```sh
 pnpm install --frozen-lockfile
@@ -66,7 +68,7 @@ Na [rodada anterior em `e486a25`](docs/evidencias/t07-testes.txt), dois testes d
 | [API simulada](src/app/api/profissionais/route.test.ts) | Dez perfis distintos e completos | 1/1 |
 | [Tema](src/styles/theme.test.ts) | Contraste de texto, bordas e foco | 5/5 |
 
-### Auditorias de 16/12/2026
+### Auditorias locais de 16/12/2026
 
 - **Teclado e axe** · O [percurso automatizado no Chrome](docs/acessibilidade/teclado.md) em `16b2447` verificou navegação, histórico, menu, perguntas, filtros, detalhes e recuperação de erro. O [axe em 11 estados](docs/evidencias/t06-browser.json) encontrou zero violações. O contraste sobre o gradiente foi inconclusivo e exigiu [cálculo separado](docs/evidencias/t06-contraste.md). A [regressão em e486a25](docs/evidencias/t07-build.md) repetiu as verificações no navegador.
 - **Leitor de tela** · A pessoa responsável pelo desafio testou com NVDA no Windows e [não relatou problemas](docs/evidencias/t06-nvda.md). O relato geral não especifica navegador, revisão ou etapas. Os anúncios descritos no [roteiro](docs/acessibilidade/roteiro-leitor-de-tela.md) são expectativas para conferência.
@@ -83,10 +85,19 @@ Para repetir com Chrome instalado e `pnpm start` ativo, rode em outro terminal o
 pnpm dlx lighthouse@13.8.0 http://localhost:3000/ --only-categories=performance,accessibility --output=html --output=json --output-path=docs/evidencias/home-mobile-1
 ```
 
+### Lighthouse em produção · 16/12/2026
+
+Na [URL pública de `7cf7eda`](docs/evidencias/t09-lighthouse.md), as medianas de três execuções por rota e perfil superaram os mínimos de 80 em desempenho e 90 em acessibilidade. As 12 execuções terminaram sem avisos.
+
+| Rota | Desempenho mobile | Desempenho desktop | Acessibilidade mobile | Acessibilidade desktop |
+| --- | ---: | ---: | ---: | ---: |
+| `/` | 99 | 100 | 100 | 100 |
+| `/atendimento` | 97 | 99 | 100 | 100 |
+
 ## Acessibilidade, performance e responsividade
 
 - **Acessibilidade** · O primeiro link pula a navegação. Links mudam de destino e botões nativos controlam painéis. A busca atualiza uma região de status sem remover o foco do campo. [Resultados de teclado e foco](docs/acessibilidade/teclado.md).
-- **Performance** · O build gera páginas estáticas. Nunito variável usa `next/font/local`. O SVG embutido tem dimensões reservadas. Não há imagens raster ou mídia secundária que exijam `next/image` ou carregamento adiado. O [inventário de recursos](docs/evidencias/t07-bundle.json) registrou 161.888 bytes de JavaScript codificado por rota antes da interação, sem identificar um módulo que justificasse divisão adicional.
+- **Performance** · O build gera páginas estáticas. Nunito variável usa `next/font/local`. A ilustração em SVG embutido tem dimensões reservadas. O [inventário de recursos de `e486a25`](docs/evidencias/t07-bundle.json) registrou 161.888 bytes de JavaScript codificado por rota antes da interação, sem identificar um módulo que justificasse divisão adicional.
 - **Responsividade** · Os estilos partem do celular. Os perfis passam para duas colunas em 600 px e três em 1024 px. As [120 verificações](docs/evidencias/t05-responsividade.md) entre 320 e 1440 px, incluindo zoom de 200% e espaçamento ampliado, não encontraram rolagem horizontal nem alvos visíveis abaixo de 44 × 44 px.
 
 ## Proposta de rollback
@@ -107,6 +118,15 @@ As medidas do [Marsha](docs/desafio/MARSHA.md) originaram os [tokens](src/styles
 
 O [registro SSR](src/styles/registry.tsx) insere as regras antes do conteúdo. A [API estática](docs/adr/0005-dados.md) entrega os dez perfis de uma vez. Filtrar no navegador evita enviar os termos digitados ao servidor. Uma lista maior exigiria reavaliar o volume transferido.
 
+### Identidade visual
+
+Em produção, `7cf7eda` identifica a Lacrei Saúde pelo nome em texto no cabeçalho e no rodapé. A revisão local usa o [favicon de um projeto anterior](src/app/favicon.ico) (100 × 81 px), fornecido pela pessoa responsável pelo desafio, na aba do navegador e na composição da marca.
+
+- **Cabeçalho** · Abaixo de 600 px, aparece [apenas o nome](docs/evidencias/t09header320.png). A partir de 600 px, o [símbolo LS fica ao lado do nome](docs/evidencias/t09header1280.png).
+- **Rodapé** · No celular, aparecem o símbolo e o nome. No [desktop](docs/evidencias/t09footer1280.png), o nome ocupa duas linhas ao lado do símbolo.
+
+O [componente da marca](src/components/site-links.tsx) usa `next/image` com texto alternativo vazio para o símbolo decorativo e mantém o nome em texto. A composição foi montada em código a partir das [referências do Marsha](docs/desafio/MARSHA.md). A comparação lado a lado com o Figma continua pendente.
+
 ## Uso de IA e Refatoração
 
 O Codex e agentes de revisão ajudaram a especificar a jornada, implementar componentes com testes e conferir os critérios de aceite. A revisão identificou duplicação em testes do Início e uma lacuna na verificação da borda do botão contornado. Os testes foram simplificados e o [teste de contraste](src/styles/theme.test.ts) passou a cobrir a borda interna. A automação não confirma a experiência de escuta do NVDA nem a fidelidade visual ao Figma.
@@ -122,6 +142,6 @@ O Codex e agentes de revisão ajudaram a especificar a jornada, implementar comp
 | [src/test](src/test) | Configuração da suíte e apoio ao axe. Os testes ficam junto aos módulos |
 | [docs](docs) | Requisitos, decisões, roteiros e evidências |
 
-1. **TODO** · Substituir a marca provisória em texto pelos arquivos oficiais autorizados, mantendo o nome acessível. A exportação do guia está desativada. Comparar as [capturas da implementação](docs/evidencias/fidelidade) com referências autorizadas a 360, 768 e 1280 px.
-2. Publicar as duas páginas, conferir a CI da revisão final e repetir o Lighthouse no endereço público.
+1. Comparar as [capturas com a marca](docs/evidencias/marca) lado a lado com referências autorizadas do Figma a 360, 768 e 1280 px.
+2. Após autorização para publicar a revisão da marca, conferir a CI e o deploy do novo commit e repetir a jornada e o Lighthouse na URL pública.
 3. Conferir o contraste renderizado no navegador e investigar a variação de desempenho do Início no Lighthouse desktop. Acompanhar os tempos da suíte na CI e reavaliar a atualização do ESLint 9 quando os plugins de React e acessibilidade admitirem a próxima versão.

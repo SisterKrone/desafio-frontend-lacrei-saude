@@ -13,10 +13,9 @@ test("identifica a demonstração, a missão e os caminhos de navegação", asyn
     </ThemeProvider>,
   );
   const footer = within(screen.getByRole("contentinfo"));
-  expect(footer.getByRole("link", { name: "Lacrei Saúde" })).toHaveAttribute(
-    "href",
-    "/",
-  );
+  const brand = footer.getByRole("link", { name: "Lacrei Saúde" });
+  expect(brand).toHaveAttribute("href", "/");
+  expect(within(brand).getByAltText("")).toBeVisible();
   expect(footer.getByRole("link", { name: "Início" })).toHaveAttribute(
     "href",
     "/",
