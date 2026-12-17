@@ -6,9 +6,9 @@ A página inicial apresenta a missão da Lacrei Saúde e leva à busca por nome,
 
 [Abrir o site na Vercel](https://desafio-frontend-lacrei-saude.vercel.app/) · [Conferir os 12 requisitos](docs/entrega/CHECKLIST.md)
 
-Em 16/12/2026, o [PR #1](https://github.com/SisterKrone/desafio-frontend-lacrei-saude/pull/1) entrou em `main` no commit [`7cf7eda`](https://github.com/SisterKrone/desafio-frontend-lacrei-saude/commit/7cf7eda). A [CI](https://github.com/SisterKrone/desafio-frontend-lacrei-saude/actions/runs/49949575795) e o deploy na Vercel passaram. A [busca de atendimento](https://desafio-frontend-lacrei-saude.vercel.app/atendimento) está disponível sem login. Consulte a [jornada pública](docs/evidencias/t09-jornada.md) e o [Lighthouse em produção](docs/evidencias/t09-lighthouse.md).
+Em 16/12/2026 (horário de Brasília), o [PR #2](https://github.com/SisterKrone/desafio-frontend-lacrei-saude/pull/2) integrou a marca LS à branch `main` no commit [`63d537a`](https://github.com/SisterKrone/desafio-frontend-lacrei-saude/commit/63d537a). A [CI](https://github.com/SisterKrone/desafio-frontend-lacrei-saude/actions/runs/49953423168) passou e a Vercel confirmou o deploy.
 
-Essa publicação usa o nome em texto. A [revisão local da marca](#identidade-visual) ainda não foi publicada.
+A [busca de atendimento](https://desafio-frontend-lacrei-saude.vercel.app/atendimento) está disponível sem login. Consulte a [verificação em produção](docs/evidencias/producao-63d537a.md) e os [relatórios do Lighthouse em HTML e JSON](docs/evidencias/lighthouse-63d537a.zip).
 
 ## Stack e escolhas
 
@@ -87,12 +87,12 @@ pnpm dlx lighthouse@13.8.0 http://localhost:3000/ --only-categories=performance,
 
 ### Lighthouse em produção · 16/12/2026
 
-Na [URL pública de `7cf7eda`](docs/evidencias/t09-lighthouse.md), as medianas de três execuções por rota e perfil superaram os mínimos de 80 em desempenho e 90 em acessibilidade. As 12 execuções terminaram sem avisos.
+As [medianas em produção de `63d537a`](docs/evidencias/producao-63d537a.md) consideram três execuções por rota e perfil. As duas rotas superaram os mínimos de 80 em desempenho e 90 em acessibilidade nos dois perfis.
 
 | Rota | Desempenho mobile | Desempenho desktop | Acessibilidade mobile | Acessibilidade desktop |
 | --- | ---: | ---: | ---: | ---: |
 | `/` | 99 | 100 | 100 | 100 |
-| `/atendimento` | 97 | 99 | 100 | 100 |
+| `/atendimento` | 99 | 99 | 100 | 100 |
 
 ## Acessibilidade, performance e responsividade
 
@@ -120,12 +120,12 @@ O [registro SSR](src/styles/registry.tsx) insere as regras antes do conteúdo. A
 
 ### Identidade visual
 
-Em produção, `7cf7eda` identifica a Lacrei Saúde pelo nome em texto no cabeçalho e no rodapé. A revisão local usa o [favicon de um projeto anterior](src/app/favicon.ico) (100 × 81 px), fornecido pela pessoa responsável pelo desafio, na aba do navegador e na composição da marca.
+A [versão publicada](docs/evidencias/producao-63d537a.md) usa o símbolo LS na marca e no ícone da aba. O favicon servido pela Vercel tem o mesmo SHA-256 do [arquivo de 100 × 81 px](src/app/favicon.ico) fornecido pela pessoa responsável pelo desafio a partir de um projeto anterior.
 
 - **Cabeçalho** · Abaixo de 600 px, aparece [apenas o nome](docs/evidencias/t09header320.png). A partir de 600 px, o [símbolo LS fica ao lado do nome](docs/evidencias/t09header1280.png).
 - **Rodapé** · No celular, aparecem o símbolo e o nome. No [desktop](docs/evidencias/t09footer1280.png), o nome ocupa duas linhas ao lado do símbolo.
 
-O [componente da marca](src/components/site-links.tsx) usa `next/image` com texto alternativo vazio para o símbolo decorativo e mantém o nome em texto. A composição foi montada em código a partir das [referências do Marsha](docs/desafio/MARSHA.md). A comparação lado a lado com o Figma continua pendente.
+O [componente da marca](src/components/site-links.tsx) usa `next/image` com texto alternativo vazio para o símbolo decorativo e mantém o nome em texto. A composição foi montada em código a partir das [referências do Marsha](docs/desafio/MARSHA.md). As [capturas das duas páginas](docs/evidencias/marca) mostram o resultado a 360, 768 e 1280 px. A comparação lado a lado com o Figma foi dispensada nesta entrega.
 
 ## Uso de IA e Refatoração
 
@@ -142,6 +142,5 @@ O Codex e agentes de revisão ajudaram a especificar a jornada, implementar comp
 | [src/test](src/test) | Configuração da suíte e apoio ao axe. Os testes ficam junto aos módulos |
 | [docs](docs) | Requisitos, decisões, roteiros e evidências |
 
-1. Comparar as [capturas com a marca](docs/evidencias/marca) lado a lado com referências autorizadas do Figma a 360, 768 e 1280 px.
-2. Após autorização para publicar a revisão da marca, conferir a CI e o deploy do novo commit e repetir a jornada e o Lighthouse na URL pública.
-3. Conferir o contraste renderizado no navegador e investigar a variação de desempenho do Início no Lighthouse desktop. Acompanhar os tempos da suíte na CI e reavaliar a atualização do ESLint 9 quando os plugins de React e acessibilidade admitirem a próxima versão.
+- Conferir o contraste renderizado no navegador e investigar a variação de desempenho do Início no Lighthouse desktop local.
+- Acompanhar os tempos da suíte na CI e reavaliar a atualização do ESLint 9 quando os plugins de React e acessibilidade admitirem a próxima versão.
