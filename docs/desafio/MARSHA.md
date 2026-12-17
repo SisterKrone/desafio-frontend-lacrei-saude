@@ -13,7 +13,11 @@ Consulta de 14/12/2026 ao [Guia de Estilo Marsha P. Johnson](https://www.figma.c
 
 A altura do rodapé depende do conteúdo. Ambas as versões têm fundo branco, fluxo vertical, espaçamento de 24, recuo superior de 1 e inferior de 24. O cabeçalho usa o gradiente linear `gradient-subtle` de `#F5FFFB` a `#FFFFFF`. Não transportar contas, contatos ou links institucionais sem destino fornecido.
 
-Em **Logo e branding → Logo - Desktop e Mobile**, o cabeçalho desktop usa símbolo e nome na horizontal. O mobile usa apenas o nome. O rodapé desktop usa símbolo e nome em duas linhas. Como os arquivos oficiais estão indisponíveis, a demonstração usará a [identificação provisória em texto](../../README.md#identidade-visual). A comparação visual deverá registrar essa diferença.
+Em **Logo e branding → Logo - Desktop e Mobile**, o cabeçalho desktop usa símbolo e nome na horizontal. O mobile usa apenas o nome. O rodapé desktop usa símbolo e nome em duas linhas.
+
+Na versão publicada em `7cf7eda`, o cabeçalho e o rodapé exibem apenas o nome em texto. A [revisão local](../../README.md#identidade-visual) usa o símbolo LS do favicon fornecido pela pessoa responsável pelo desafio. A composição com o nome foi montada em código. A exportação da marca completa do guia continua indisponível e a comparação lado a lado com o Figma permanece pendente.
+
+No cabeçalho, a revisão local exibe [apenas o nome abaixo de 600 px](../evidencias/t09header320.png) e [símbolo e nome na horizontal a partir de 600 px](../evidencias/t09header1280.png). O rodapé móvel reúne símbolo e nome. No [rodapé desktop](../evidencias/t09footer1280.png), o nome ocupa duas linhas ao lado do símbolo.
 
 ## Button → Estilos → ButtonDefault
 

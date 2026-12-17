@@ -20,7 +20,10 @@ test("pula a navegação, abre o menu e volta ao acionador com Esc", async () =>
   expect(skip).toHaveFocus();
   expect(skip).toHaveAttribute("href", "#conteudo");
   await user.tab();
-  expect(screen.getByRole("link", { name: "Lacrei Saúde" })).toHaveFocus();
+  const brand = screen.getByRole("link", { name: "Lacrei Saúde" });
+  expect(brand).toHaveAttribute("href", "/");
+  expect(within(brand).getByAltText("")).not.toBeVisible();
+  expect(brand).toHaveFocus();
   await user.tab();
   const menu = screen.getByRole("button", { name: "Menu", expanded: false });
   expect(menu).toHaveFocus();

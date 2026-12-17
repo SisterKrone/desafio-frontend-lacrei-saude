@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import styled, { css } from "styled-components";
 
@@ -30,16 +31,40 @@ export const SiteLink = styled(Link)`
   }
 `;
 
-// TODO: substituir o texto pela marca oficial quando os arquivos forem disponibilizados.
 const Wordmark = styled(SiteLink)`
-  font-size: ${({ theme }) => theme.type.subtitle};
+  gap: ${({ theme }) => theme.space.xxs};
+  font-size: ${({ theme }) => theme.type.lead};
   line-height: ${({ theme }) => theme.type.tight};
+  img {
+    width: ${({ theme }) => theme.space.lg};
+    height: auto;
+  }
+  header & img {
+    display: none;
+  }
+  @media (min-width: ${({ theme }) => theme.breakpoint.tablet}) {
+    font-size: ${({ theme }) => theme.type.subtitle};
+    header & img {
+      display: block;
+    }
+  }
+  @media (min-width: ${({ theme }) => theme.breakpoint.desktop}) {
+    footer & span span {
+      display: block;
+    }
+    footer & img {
+      width: ${({ theme }) => theme.space.section};
+    }
+  }
 `;
 
 export function Brand({ onClick }: { onClick?: () => void }) {
   return (
     <Wordmark href="/" onClick={onClick}>
-      Lacrei Saúde
+      <Image src="/favicon.ico" alt="" width={100} height={81} unoptimized />
+      <span>
+        Lacrei <span>Saúde</span>
+      </span>
     </Wordmark>
   );
 }
